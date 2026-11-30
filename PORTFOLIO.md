@@ -2,13 +2,13 @@
 
 ## Gallery
 
-| Project | Week | One line | Link |
-| --- | --- |---| --- |
-| Text Adventure | 2–3 | A really simple text-based game | [repo or file] |
-| Hello Arcade (paddle + ball) | 6 | [what it is] | [repo] |
-| Midterm: [title] | 8 | [what it is] | [repo] |
-| Mini Shooter | 10–11 | [what it is] | [repo] |
-| Final: [title] | 12–13 | [one-sentence pitch] | [this repo] |
+| Project | Week | One line | Link                                                |
+| --- | --- |---|-----------------------------------------------------|
+| Text Adventure | 2–3 | A really simple text-based game | [text_adventure](Portfolio items/text_adventure.py) |
+| Hello Arcade (paddle + ball) | 6 | [what it is] | [repo]                                              |
+| Midterm: [title] | 8 | [what it is] | [repo]                                              |
+| Mini Shooter | 10–11 | [what it is] | [repo]                                              |
+| Final: [title] | 12–13 | [one-sentence pitch] | [this repo]                                         |
 
 ![Final game screenshot](screenshots/final.png)
 
