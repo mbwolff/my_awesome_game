@@ -4,7 +4,7 @@
 
 | Project | Week | One line | Link                                                |
 | --- | --- |---|-----------------------------------------------------|
-| Text Adventure | 2–3 | A really simple text-based game | [text_adventure](Portfolio items/text_adventure.py) |
+| Text Adventure | 2–3 | A really simple text-based game | [text_adventure](Portfolio_items/text_adventure.py) |
 | Hello Arcade (paddle + ball) | 6 | [what it is] | [repo]                                              |
 | Midterm: [title] | 8 | [what it is] | [repo]                                              |
 | Mini Shooter | 10–11 | [what it is] | [repo]                                              |
