@@ -1,10 +1,10 @@
-# [Your name] — Game Programming Portfolio, Fall 2026
+# Mark Wolff — Game Programming Portfolio, Fall 2026
 
 ## Gallery
 
 | Project | Week | One line | Link |
-| --- | --- | --- | --- |
-| Text Adventure | 2–3 | [what it is] | [repo or file] |
+| --- | --- |---| --- |
+| Text Adventure | 2–3 | A really simple text-based game | [repo or file] |
 | Hello Arcade (paddle + ball) | 6 | [what it is] | [repo] |
 | Midterm: [title] | 8 | [what it is] | [repo] |
 | Mini Shooter | 10–11 | [what it is] | [repo] |
