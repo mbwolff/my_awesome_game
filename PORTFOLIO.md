@@ -2,15 +2,16 @@
 
 ## Gallery
 
-| Project | Week | One line | Link                                                |
-| --- | --- |---|-----------------------------------------------------|
+| Project | Week | One line                        | Link                                                |
+| --- | --- |---------------------------------|-----------------------------------------------------|
 | Text Adventure | 2–3 | A really simple text-based game | [text_adventure](Portfolio_items/text_adventure.py) |
-| Hello Arcade (paddle + ball) | 6 | [what it is] | [repo]                                              |
-| Midterm: [title] | 8 | [what it is] | [repo]                                              |
-| Mini Shooter | 10–11 | [what it is] | [repo]                                              |
-| Final: [title] | 12–13 | [one-sentence pitch] | [this repo]                                         |
+| Hello Arcade (paddle + ball) | 6 | My first arcade game            | [repo]                                              |
+| Midterm: [title] | 8 | [what it is]                    | [repo]                                              |
+| Mini Shooter | 10–11 | [what it is]                    | [repo]                                              |
+| Final: [title] | 12–13 | [one-sentence pitch]            | [this repo]                                         |
 
 ![Final game screenshot](screenshots/final.png)
+![What we need to do on 12/3](screenshots/lab20261203.png)
 
 ## Reflection (500–800 words)
 
